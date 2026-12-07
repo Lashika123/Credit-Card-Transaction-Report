@@ -1,4 +1,4 @@
-# Credit Card Transaction Dashboard
+# Credit Card Transaction Report
 
 An analysis of credit card transactions and customer details using **SQL Server** and **Power BI**.
 
